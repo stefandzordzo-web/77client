@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "client77",
+  "version": "${version}",
+  "name": "77 CLIENT",
+  "description": "Minimalistyczny, fioletowo-czarny klient pomocniczy dla Minecraft 1.21.4. Bez manipulacji pakietami i bez omijania zabezpieczeń serwerów.",
+  "authors": ["77"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.client77.Client77"]
+  },
+  "mixins": ["client77.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
